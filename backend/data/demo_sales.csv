@@ -1,0 +1,3 @@
+lead_email,campaign_slug,amount,currency,stage,closed_at,metadata_json
+mateo@orbitdigital.agency,partner-referrals-h1,24000,USD,won,2026-03-12T18:30:00+00:00,"{""contract_term"": ""12_months"", ""sales_rep"": ""Lucia Ramos""}"
+derek@fincorebank.com,fintech-nurture-2026,39000,USD,won,2026-03-16T20:00:00+00:00,"{""contract_term"": ""24_months"", ""sales_rep"": ""Lucia Ramos""}"

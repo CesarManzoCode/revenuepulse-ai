@@ -1,0 +1,5 @@
+slug,name,channel,status,budget,started_at,ended_at,goals_json,metadata_json
+mid-market-expansion-q2,Q2 Mid-Market Expansion,email,active,42000,2026-01-10T09:00:00+00:00,,"{""target_pipeline"": 250000, ""target_accounts"": 80, ""region"": ""North America""}","{""owner"": ""Growth Ops"", ""segment"": ""mid-market"", ""primary_offer"": ""RevenuePulse Pro""}"
+whatsapp-reactivation-sprint,WhatsApp Reactivation Sprint,whatsapp,active,12000,2026-02-03T09:00:00+00:00,,"{""reactivation_target"": 120, ""sql_goal"": 18}","{""owner"": ""Lifecycle Marketing"", ""segment"": ""existing pipeline"", ""primary_offer"": ""AI Follow-up""}"
+fintech-nurture-2026,Fintech Nurture 2026,email,active,28000,2026-01-24T09:00:00+00:00,,"{""mql_target"": 200, ""demo_goal"": 25}","{""owner"": ""Demand Gen"", ""segment"": ""fintech"", ""primary_offer"": ""RevenuePulse Enterprise""}"
+partner-referrals-h1,Partner Referral Program,partner,active,18000,2026-01-05T09:00:00+00:00,,"{""partner_pipeline"": 150000, ""close_goal"": 12}","{""owner"": ""Partnerships"", ""segment"": ""agency / consultants"", ""primary_offer"": ""Implementation Accelerator""}"

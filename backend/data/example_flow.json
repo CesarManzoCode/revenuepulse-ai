@@ -1,0 +1,37 @@
+{
+  "journey_name": "Fintech launch acceleration",
+  "lead": {
+    "full_name": "Camila Ruiz",
+    "company_name": "Finverse Pay",
+    "source": "email",
+    "campaign": "fintech-nurture-2026",
+    "expected_value": 48000
+  },
+  "timeline": [
+    {
+      "step": 1,
+      "event": "Inbound email received",
+      "detail": "Launch deadline and approved budget identified."
+    },
+    {
+      "step": 2,
+      "event": "Lead scored",
+      "detail": "Behavioral analysis detected urgency, budget, and API evaluation signals."
+    },
+    {
+      "step": 3,
+      "event": "Automated follow-up prepared",
+      "detail": "System recommends architecture-led messaging for technical stakeholders."
+    },
+    {
+      "step": 4,
+      "event": "Demo requested",
+      "detail": "Lead promoted from engaged to qualified / opportunity."
+    },
+    {
+      "step": 5,
+      "event": "Sale attributed",
+      "detail": "Revenue linked back to fintech nurture campaign and email source."
+    }
+  ]
+}
